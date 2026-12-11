@@ -16,6 +16,7 @@ const allowedOrigins = [
   "http://localhost:5173",
   "http://localhost:5000",
   "https://jobtrack-server-i6wi.onrender.com",
+  "https://jobtracker301.vercel.app/",
   process.env.FRONTEND_URL,
 ].filter(Boolean);
 
